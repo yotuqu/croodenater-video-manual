@@ -315,3 +315,5 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 .step-frame>.cursor-photo.cursor-control{align-self:flex-end}
 .cursor-photo .guide-pointer{position:absolute;left:var(--pointer-x);top:var(--pointer-y);width:30px;height:30px;transform:translate(-1px,-1px);background:url('media/guide-cursor.svg') 0 0/100% 100% no-repeat;pointer-events:none;z-index:1;filter:drop-shadow(0 1px 1px #0003)}
 @media(max-width:850px){.cursor-photo .guide-pointer{width:24px;height:24px}}
+
+.video-operation{display:block;max-width:800px;margin:12px auto 0}.operation-video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:0;background:#eeeae5}.voice-license-note{font-size:14px;line-height:1.65;margin:12px 0 0}@media(max-width:620px){.video-operation{margin-top:4px}.voice-license-note{font-size:13px}}
