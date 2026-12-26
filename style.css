@@ -292,3 +292,17 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 .effect-detail h2{font-size:14px;font-weight:600;margin:0 0 3px}
 @media(max-width:950px){.visual-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}.effect-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:600px){.visual-grid{grid-template-columns:1fr;gap:0}.visual-index{padding:25px 0 36px}.visual-link{grid-template-columns:104px minmax(0,1fr) 16px;gap:13px;padding:10px 0}.visual-link .nav-thumb{width:104px;height:58px}.visual-label{font-size:16px}.effect-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.effect-entry summary{font-size:15px}.effect-entry[open]{grid-column:1/-1}}
+
+/* Guided steps show the real control corresponding to the selected action. */
+.guided-operation{align-items:start}
+.step-stage{min-width:0;background:#f0ede6;padding:12px}
+.step-frame{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+.step-frame[hidden]{display:none!important}
+.step-frame img{display:block;max-width:100%;width:auto;height:auto;max-height:450px;object-fit:contain;border-radius:0}
+.step-frame .step-control{width:auto;max-width:260px;max-height:136px;align-self:flex-end}
+.step-photo-hint{font-size:12px;margin:9px 0 0;color:var(--灰);text-align:center}
+.guided-steps li{padding:5px 0;align-items:baseline}
+.guided-steps li button{width:100%;padding:7px 9px;border-radius:0;line-height:1.45}
+.guided-steps li button[aria-current]{background:#ede8df;text-decoration:none}
+.guided-steps li button:after{content:none}
+@media(max-width:850px){.step-stage{padding:7px}.step-frame img{max-height:320px}.step-frame .step-control{max-height:85px}.step-photo-hint{margin:5px 0;font-size:11px}.guided-steps li button{padding:4px 7px}}
