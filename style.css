@@ -317,3 +317,5 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 @media(max-width:850px){.cursor-photo .guide-pointer{width:24px;height:24px}}
 
 .video-operation{display:block;max-width:800px;margin:12px auto 0}.operation-video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:0;background:#eeeae5}.voice-license-note{font-size:14px;line-height:1.65;margin:12px 0 0}@media(max-width:620px){.video-operation{margin-top:4px}.voice-license-note{font-size:13px}}
+
+.wide-video .operation-video{aspect-ratio:16/9}
