@@ -325,3 +325,6 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 
 /* Operation-to-operation navigation: compact links before a prerequisite-dependent demonstration. */
 .op-before{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 16px;margin:-6px 0 18px;font-size:14px;line-height:1.8}.op-before span{color:var(--灰);font-size:12px}.op-before a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.article-nav a{overflow-wrap:anywhere;min-width:0}@media(max-width:480px){.op-before{margin:0 0 12px;gap:4px 12px;font-size:13px}}
+
+/* 小さい画面で見出し末尾の一文字を孤立させない。 */
+@media(max-width:480px){.article-title h1{text-wrap:balance}}
