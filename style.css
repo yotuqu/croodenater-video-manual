@@ -322,3 +322,6 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 
 /* Update route: the two platform choices are separate, and links are visibly actionable. */
 .update-choices h3{font-size:18px;font-weight:600;margin:12px 0 5px}.update-choices h3:not(:first-of-type){margin-top:20px;padding-top:12px;border-top:1px solid var(--区切り)}.update-choices p{line-height:1.55;margin:5px 0}.update-choices a{text-decoration:underline;text-underline-offset:3px}.update-choices p:has(a){display:flex;flex-wrap:wrap;gap:6px 14px}
+
+/* Operation-to-operation navigation: compact links before a prerequisite-dependent demonstration. */
+.op-before{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 16px;margin:-6px 0 18px;font-size:14px;line-height:1.8}.op-before span{color:var(--灰);font-size:12px}.op-before a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.article-nav a{overflow-wrap:anywhere;min-width:0}@media(max-width:480px){.op-before{margin:0 0 12px;gap:4px 12px;font-size:13px}}
