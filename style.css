@@ -306,3 +306,12 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 .guided-steps li button[aria-current]{background:#ede8df;text-decoration:none}
 .guided-steps li button:after{content:none}
 @media(max-width:850px){.step-stage{padding:7px}.step-frame img{max-height:320px}.step-frame .step-control{max-height:85px}.step-photo-hint{margin:5px 0;font-size:11px}.guided-steps li button{padding:4px 7px}}
+
+/* 操作写真の実際の操作位置を示すカーソル。元画像はそのまま。 */
+.cursor-photo{position:relative;display:inline-block;max-width:100%;line-height:0;vertical-align:top;flex-shrink:0}
+.cursor-photo>img{display:block;max-width:100%;height:auto}
+.task-photo>.cursor-photo{display:block;width:100%}
+.task-photo>.cursor-photo.cursor-narrow{max-width:500px}
+.step-frame>.cursor-photo.cursor-control{align-self:flex-end}
+.cursor-photo .guide-pointer{position:absolute;left:var(--pointer-x);top:var(--pointer-y);width:30px;height:30px;transform:translate(-1px,-1px);background:url('media/guide-cursor.svg') 0 0/100% 100% no-repeat;pointer-events:none;z-index:1;filter:drop-shadow(0 1px 1px #0003)}
+@media(max-width:850px){.cursor-photo .guide-pointer{width:24px;height:24px}}
