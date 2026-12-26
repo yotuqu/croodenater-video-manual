@@ -328,3 +328,5 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 
 /* 小さい画面で見出し末尾の一文字を孤立させない。 */
 @media(max-width:480px){.article-title h1{text-wrap:balance}}
+
+.cut-chapters{display:flex;flex-wrap:wrap;gap:6px 18px;max-width:800px;margin:0 auto 16px}.cut-chapters button{background:none;border:0;padding:7px 0;color:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px}.cut-chapters button[aria-current="step"]{font-weight:700}
