@@ -4,3 +4,6 @@
 作者による公開ライセンス：CC0 1.0 Universal
 https://creativecommons.org/publicdomain/zero/1.0/
 映像の一部を8秒に切り出し、音声を除去した素材を、隔離状態で起動したCroodenater Videoで実際に編集・撮影しました。
+
+追加したエフェクト見本：Croodenater Video 1.4.3の同梱ブラウザ見本、および同じアプリの見本描画器で生成した画像。元の風景写真は既存ブラウザ見本と同じ、利用者提供の写真。
+初回設定：Mac上で隔離プロフィールを使って起動したCroodenater Videoの実画面を撮影。5言語。

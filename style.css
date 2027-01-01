@@ -330,3 +330,21 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 @media(max-width:480px){.article-title h1{text-wrap:balance}}
 
 .cut-chapters{display:flex;flex-wrap:wrap;gap:6px 18px;max-width:800px;margin:0 auto 16px}.cut-chapters button{background:none;border:0;padding:7px 0;color:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px}.cut-chapters button[aria-current="step"]{font-weight:700}
+
+/* 1.4.3 release links and scoped terminal instructions */
+.release-strip{padding-top:12px;padding-bottom:12px;border-bottom:1px solid #d7d0c5;font-size:14px;overflow-wrap:anywhere}
+.release-strip a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.copy-command{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;background:#eee9df;max-width:100%;font-size:13px}
+.release-list{max-width:760px}
+.release-list .faq{margin:0;padding:18px 0;border-bottom:1px solid #d7d0c5}
+.first-guide-shot{display:block;max-width:100%;height:auto;margin:12px auto 18px}
+
+.release-list{max-width:none}
+.release-visual{display:grid;grid-template-columns:minmax(140px,300px) minmax(0,1fr);gap:20px;align-items:center}
+.release-visual-image{display:block;min-width:0}
+.release-visual-image img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#eee9df;display:block}
+.release-visual h2 a{color:inherit;text-decoration:none}
+.release-visual h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.first-guide-steps li{display:block}
+.first-guide-shot{max-width:min(100%,650px);margin-left:0}
+@media(max-width:620px){.release-visual{grid-template-columns:minmax(0,1fr);gap:9px}.release-visual-image img{max-height:185px}.release-visual h2{margin-top:0}}
