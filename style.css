@@ -348,3 +348,5 @@ html:not(:lang(ja)) .steps li button{font-size:15px}
 .first-guide-steps li{display:block}
 .first-guide-shot{max-width:min(100%,650px);margin-left:0}
 @media(max-width:620px){.release-visual{grid-template-columns:minmax(0,1fr);gap:9px}.release-visual-image img{max-height:185px}.release-visual h2{margin-top:0}}
+
+.first-guide-steps li{display:grid;align-items:start}.first-guide-steps .first-guide-shot{grid-column:2;margin-top:4px}
